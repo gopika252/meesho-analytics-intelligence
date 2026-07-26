@@ -1,0 +1,501 @@
+order_id,order_date,customer_name,city,state,category,product,quantity,price,discount,payment_mode,order_status,rating,delivery_days
+1001,05-01-2026,Priya Sharma,Kochi,Kerala,Fashion,Kurti,2,799,10,UPI,Delivered,5,3
+1002,06-01-2026,Rahul Kumar,Bengaluru,Karnataka,Electronics,Earbuds,1,1499,5,Card,Delivered,4,2
+1003,07-01-2026,Anjali Nair,Chennai,Tamil Nadu,Beauty,Face Wash,3,249,15,COD,Delivered,5,4
+1004,08-01-2026,Sneha Patel,Mumbai,Maharashtra,Home & Kitchen,Mixer,1,2499,20,UPI,Delivered,4,5
+1005,09-01-2026,Arjun Singh,Delhi,Delhi,Grocery,Rice 5kg,2,699,8,Net Banking,Delivered,5,3
+1006,10-01-2026,Neha Das,Hyderabad,Telangana,Fashion,Saree,1,1299,12,COD,Delivered,5,4
+1007,11-01-2026,Vivek Rao,Pune,Maharashtra,Electronics,Smart Watch,1,2999,10,Card,Delivered,4,2
+1008,12-01-2026,Meera Menon,Kochi,Kerala,Beauty,Shampoo,2,399,5,UPI,Delivered,5,3
+1009,13-01-2026,Kiran Reddy,Hyderabad,Telangana,Home & Kitchen,Pressure Cooker,1,1899,18,COD,Delivered,4,5
+1010,14-01-2026,Aisha Khan,Bengaluru,Karnataka,Fashion,T-Shirt,3,599,10,UPI,Delivered,5,2
+1011,09-04-2026,Rahul Kumar,Lucknow,Uttar Pradesh,Electronics,Earbuds,4,1330,23,Credit Card,Delivered,4,5
+1012,27-03-2026,Lakshmi Nair,Visakhapatnam,Andhra Pradesh,Beauty,Lipstick,3,1658,29,COD,Delivered,5,2
+1013,30-07-2026,Arjun Singh,Chandigarh,Chandigarh,Beauty,Lipstick,2,1658,21,Net Banking,Delivered,5,3
+1014,07-12-2026,Anu Joseph,Chandigarh,Chandigarh,Electronics,Mobile Charger,3,1897,18,Debit Card,Delivered,5,5
+1015,22-09-2026,Riya Patel,Ahmedabad,Gujarat,Grocery,Sugar,1,408,0,Wallet,Delivered,5,7
+1016,02-09-2026,Akash Nair,Lucknow,Uttar Pradesh,Beauty,Sunscreen,5,189,6,COD,Processing,,
+1017,14-06-2026,Kiran Reddy,Lucknow,Uttar Pradesh,Grocery,Rice 5kg,4,202,17,UPI,Delivered,3,6
+1018,24-05-2026,Anjali Nair,Indore,Madhya Pradesh,Beauty,Lipstick,1,1658,20,Credit Card,Delivered,5,7
+1019,08-08-2026,Sanjay Kumar,Mysuru,Karnataka,Fashion,Leggings,2,1756,30,COD,Shipped,,1
+1020,18-12-2026,Aisha Khan,Mumbai,Maharashtra,Beauty,Sunscreen,3,189,10,COD,Delivered,4,5
+1021,19-04-2026,Vivek Rao,Kochi,Not Found,Beauty,Perfume,2,851,2,UPI,Returned,2,
+1022,19-05-2026,Nikhil Sharma,Indore,Madhya Pradesh,Grocery,Wheat Flour,1,500,13,COD,Returned,1,
+1023,16-04-2026,Sanjay Kumar,Pune,Maharashtra,Grocery,Cooking Oil,3,1939,14,Credit Card,Delivered,4,2
+1024,15-10-2026,Vivek Rao,Visakhapatnam,Andhra Pradesh,Grocery,Rice 5kg,4,202,26,COD,Delivered,5,5
+1025,18-01-2026,Rohit Verma,Coimbatore,Tamil Nadu,Grocery,Salt,3,270,12,Net Banking,Delivered,3,5
+1026,31-12-2026,Anu Joseph,Kozhikode,Kerala,Fashion,Saree,2,400,26,Wallet,Delivered,5,6
+1027,11-01-2026,Divya Iyer,Chandigarh,Chandigarh,Fashion,Shirt,2,765,2,UPI,Delivered,3,3
+1028,26-07-2026,Aisha Khan,Mysuru,Karnataka,Electronics,Mobile Charger,1,1897,7,Credit Card,Delivered,4,6
+1029,06-11-2026,Aisha Khan,Chennai,Tamil Nadu,Home & Kitchen,Mixer,2,1200,4,COD,Delivered,5,5
+1030,07-12-2026,Anu Joseph,Guwahati,Assam,Electronics,Power Bank,5,404,10,Net Banking,Delivered,5,6
+1031,15-05-2026,Rohit Verma,Jaipur,Rajasthan,Grocery,Cooking Oil,1,1939,7,Debit Card,Delivered,4,6
+1032,17-05-2026,Anjali Nair,Visakhapatnam,Andhra Pradesh,Grocery,Salt,4,270,21,Debit Card,Delivered,3,4
+1033,16-04-2026,Rahul Kumar,Thiruvananthapuram,Kerala,Grocery,Sugar,5,408,18,Credit Card,Shipped,,1
+1034,06-03-2026,Kiran Reddy,Hyderabad,Telangana,Home & Kitchen,Water Bottle,1,270,29,Net Banking,Shipped,,2
+1035,16-09-2026,Vivek Rao,Bhubaneswar,Odisha,Grocery,Tea Powder,3,893,10,Debit Card,Delivered,5,6
+1036,21-01-2026,Anu Joseph,Pune,Maharashtra,Fashion,Leggings,5,1756,11,Net Banking,Delivered,5,4
+1037,25-07-2026,Nikhil Sharma,Hyderabad,Telangana,Grocery,Salt,1,270,5,Debit Card,Cancelled,1,
+1038,20-03-2026,Priya Sharma,Chennai,Tamil Nadu,Grocery,Wheat Flour,2,500,3,Credit Card,Returned,3,
+1039,04-10-2026,Kiran Reddy,Visakhapatnam,Andhra Pradesh,Grocery,Tea Powder,3,893,9,COD,Processing,,
+1040,23-06-2026,Riya Patel,Lucknow,Uttar Pradesh,Home & Kitchen,Mixer,1,1200,26,Net Banking,Cancelled,2,
+1041,04-02-2026,Divya Iyer,Chandigarh,Chandigarh,Electronics,Bluetooth Speaker,3,1282,19,Debit Card,Shipped,,3
+1042,23-05-2026,Rohit Verma,Kochi,Not Found,Fashion,Leggings,1,1756,13,Wallet,Delivered,5,3
+1043,17-07-2026,Anjali Nair,Jaipur,Rajasthan,Grocery,Tea Powder,3,893,11,UPI,Returned,1,
+1044,16-04-2026,Rohit Verma,Delhi,Delhi,Beauty,Moisturizer,1,132,7,Wallet,Delivered,3,6
+1045,15-03-2026,Akash Nair,Guwahati,Assam,Fashion,T-Shirt,4,700,29,Net Banking,Returned,1,
+1046,28-07-2026,Divya Iyer,Lucknow,Uttar Pradesh,Fashion,T-Shirt,3,700,20,Debit Card,Delivered,3,7
+1047,08-09-2026,Rahul Kumar,Thiruvananthapuram,Kerala,Fashion,T-Shirt,3,700,14,Wallet,Delivered,4,6
+1048,06-10-2026,Rahul Kumar,Patna,Bihar,Fashion,Shirt,2,765,9,Credit Card,Cancelled,3,
+1049,01-04-2026,Lakshmi Nair,Kozhikode,Kerala,Beauty,Shampoo,4,986,6,COD,Returned,3,
+1050,30-10-2026,Sneha Patel,Pune,Maharashtra,Beauty,Shampoo,5,986,22,Wallet,Processing,,
+1051,14-10-2026,Aditya Singh,Mysuru,Karnataka,Electronics,Bluetooth Speaker,5,1282,4,Wallet,Delivered,4,5
+1052,04-02-2026,Sanjay Kumar,Hyderabad,Telangana,Electronics,Earbuds,4,1330,7,Debit Card,Shipped,,3
+1053,05-10-2026,Riya Patel,Thiruvananthapuram,Kerala,Beauty,Moisturizer,5,132,25,Credit Card,Processing,,
+1054,30-11-2026,Aditya Singh,Pune,Maharashtra,Beauty,Shampoo,5,986,9,Net Banking,Delivered,4,5
+1055,10-09-2026,Priya Sharma,Bengaluru,Karnataka,Electronics,USB Cable,4,1867,1,Debit Card,Shipped,,2
+1056,23-10-2026,Anjali Nair,Visakhapatnam,Andhra Pradesh,Beauty,Face Wash,3,1702,6,Net Banking,Delivered,4,7
+1057,11-07-2026,Anjali Nair,Patna,Bihar,Fashion,T-Shirt,5,700,13,Net Banking,Delivered,5,4
+1058,21-11-2026,Rohit Verma,Mysuru,Karnataka,Home & Kitchen,Storage Box,4,965,21,Wallet,Delivered,5,7
+1059,20-11-2026,Pooja Gupta,Bhubaneswar,Odisha,Grocery,Cooking Oil,1,1939,1,UPI,Processing,,
+1060,05-10-2026,Pooja Gupta,Delhi,Delhi,Grocery,Tea Powder,1,893,28,UPI,Delivered,4,6
+1061,11-11-2026,Anjali Nair,Bengaluru,Karnataka,Home & Kitchen,Storage Box,3,965,25,Net Banking,Returned,1,
+1062,07-08-2026,Sneha Patel,Ahmedabad,Gujarat,Home & Kitchen,Knife Set,1,871,22,UPI,Shipped,,5
+1063,27-09-2026,Aditya Singh,Hyderabad,Telangana,#N/A,Kurti,4,500,2,UPI,Delivered,3,7
+1064,04-08-2026,Divya Iyer,Mumbai,Maharashtra,#N/A,Kurti,2,#N/A,18,COD,Returned,3,
+1065,12-01-2026,Aditya Singh,Delhi,Delhi,Fashion,T-Shirt,3,700,7,Debit Card,Delivered,3,4
+1066,22-06-2026,Pooja Gupta,Mysuru,Karnataka,Home & Kitchen,Pressure Cooker,4,637,22,Wallet,Delivered,3,4
+1067,05-12-2026,Anjali Nair,Delhi,Delhi,Fashion,T-Shirt,2,700,6,Net Banking,Delivered,3,4
+1068,25-12-2026,Anu Joseph,Bengaluru,Karnataka,Grocery,Sugar,5,408,13,Credit Card,Processing,,
+1069,15-09-2026,Riya Patel,Mysuru,Karnataka,Fashion,Jeans,5,1950,0,Net Banking,Cancelled,2,
+1070,25-08-2026,Anu Joseph,Thiruvananthapuram,Kerala,Beauty,Perfume,1,851,18,Wallet,Delivered,4,5
+1071,20-12-2026,Pooja Gupta,Pune,Maharashtra,Home & Kitchen,Lunch Box,1,561,19,UPI,Shipped,,5
+1072,14-03-2026,Vivek Rao,Kozhikode,Kerala,Home & Kitchen,Storage Box,2,965,27,COD,Returned,2,
+1073,05-12-2026,Meera Menon,Jaipur,Rajasthan,Home & Kitchen,Pressure Cooker,1,637,19,Wallet,Processing,,
+1074,23-06-2026,Meera Menon,Mumbai,Maharashtra,Grocery,Tea Powder,4,893,2,Debit Card,Delivered,5,6
+1075,03-06-2026,Riya Patel,Delhi,Delhi,Fashion,Saree,4,400,1,Wallet,Processing,,
+1076,07-11-2026,Akash Nair,Ahmedabad,Gujarat,Electronics,USB Cable,3,1867,6,Debit Card,Delivered,3,5
+1077,08-02-2026,Rahul Kumar,Mumbai,Maharashtra,Fashion,T-Shirt,4,700,5,Debit Card,Delivered,5,7
+1078,13-04-2026,Anjali Nair,Guwahati,Assam,#N/A,Kurti,1,#N/A,11,Credit Card,Processing,,
+1079,29-08-2026,Kiran Reddy,Mumbai,Maharashtra,Grocery,Salt,1,270,10,Credit Card,Delivered,5,3
+1080,20-01-2026,Pooja Gupta,Indore,Madhya Pradesh,#N/A,Kurti,4,#N/A,12,COD,Delivered,4,6
+1081,13-07-2026,Kiran Reddy,Chennai,Tamil Nadu,Beauty,Face Wash,2,1702,25,Credit Card,Delivered,4,3
+1082,01-01-2026,Lakshmi Nair,Indore,Madhya Pradesh,Beauty,Face Wash,2,1702,22,Debit Card,Delivered,5,4
+1083,05-08-2026,Priya Sharma,Mumbai,Maharashtra,Grocery,Tea Powder,3,893,3,Debit Card,Delivered,3,5
+1084,05-12-2026,Sneha Patel,Pune,Maharashtra,Home & Kitchen,Mixer,4,1200,16,UPI,Delivered,4,3
+1085,01-07-2026,Aisha Khan,Mumbai,Maharashtra,Beauty,Face Wash,5,1702,1,COD,Shipped,,3
+1086,22-10-2026,Pooja Gupta,Delhi,Delhi,Electronics,Smart Watch,4,1301,2,COD,Delivered,4,3
+1087,14-08-2026,Pooja Gupta,Patna,Bihar,Fashion,Jeans,4,1950,1,Wallet,Cancelled,1,
+1088,02-10-2026,Rahul Kumar,Coimbatore,Tamil Nadu,Beauty,Sunscreen,3,189,22,Debit Card,Delivered,4,6
+1089,21-12-2026,Aditya Singh,Kochi,Not Found,Fashion,Saree,4,400,7,Wallet,Delivered,4,4
+1090,12-05-2026,Arjun Singh,Ahmedabad,Gujarat,Fashion,Leggings,2,1756,28,Net Banking,Delivered,5,4
+1091,14-03-2026,Rohit Verma,Patna,Bihar,Fashion,Jeans,3,1950,24,Credit Card,Delivered,4,4
+1092,03-02-2026,Pooja Gupta,Pune,Maharashtra,Electronics,USB Cable,1,1867,23,COD,Cancelled,3,
+1093,27-07-2026,Divya Iyer,Mumbai,Maharashtra,Electronics,Power Bank,4,404,4,Net Banking,Returned,1,
+1094,30-11-2026,Priya Sharma,Kozhikode,Kerala,Electronics,Smart Watch,3,1301,11,Credit Card,Delivered,5,7
+1095,02-06-2026,Divya Iyer,Pune,Maharashtra,Beauty,Shampoo,5,986,10,UPI,Returned,3,
+1096,06-09-2026,Neha Das,Bengaluru,Karnataka,Grocery,Wheat Flour,3,500,13,Net Banking,Delivered,5,5
+1097,28-09-2026,Aditya Singh,Ahmedabad,Gujarat,Home & Kitchen,Pressure Cooker,2,637,26,Net Banking,Shipped,,2
+1098,01-02-2026,Nikhil Sharma,Visakhapatnam,Andhra Pradesh,#N/A,Kurti,1,#N/A,26,COD,Returned,3,
+1099,03-10-2026,Priya Sharma,Visakhapatnam,Andhra Pradesh,Fashion,Shirt,1,765,10,COD,Processing,,
+1100,12-12-2026,Divya Iyer,Patna,Bihar,Grocery,Wheat Flour,5,500,2,UPI,Cancelled,2,
+1101,30-05-2026,Anjali Nair,Ahmedabad,Gujarat,Beauty,Shampoo,1,986,4,Wallet,Cancelled,3,
+1102,12-03-2026,Akash Nair,Jaipur,Rajasthan,Home & Kitchen,Storage Box,4,965,0,UPI,Delivered,5,7
+1103,24-06-2026,Vivek Rao,Mysuru,Karnataka,Beauty,Sunscreen,4,189,25,COD,Returned,1,
+1104,09-12-2026,Aditya Singh,Lucknow,Uttar Pradesh,Grocery,Wheat Flour,1,500,18,COD,Cancelled,1,
+1105,01-05-2026,Kiran Reddy,Mumbai,Maharashtra,Grocery,Sugar,2,408,29,Wallet,Delivered,5,2
+1106,10-07-2026,Rohit Verma,Coimbatore,Tamil Nadu,Grocery,Salt,1,270,28,Credit Card,Delivered,3,5
+1107,06-05-2026,Nikhil Sharma,Mumbai,Maharashtra,Home & Kitchen,Storage Box,4,965,6,Debit Card,Delivered,5,6
+1108,23-08-2026,Pooja Gupta,Mysuru,Karnataka,Home & Kitchen,Knife Set,4,871,11,COD,Processing,,
+1109,02-11-2026,Pooja Gupta,Guwahati,Assam,Fashion,Leggings,2,1756,3,Credit Card,Cancelled,1,
+1110,03-09-2026,Priya Sharma,Thiruvananthapuram,Kerala,Grocery,Rice 5kg,3,202,5,Wallet,Returned,3,
+1111,06-01-2026,Divya Iyer,Patna,Bihar,Electronics,Mobile Charger,4,1897,27,UPI,Processing,,
+1112,29-04-2026,Sneha Patel,Jaipur,Rajasthan,Fashion,Leggings,3,1756,12,UPI,Delivered,3,4
+1113,20-01-2026,Aditya Singh,Chandigarh,Chandigarh,Fashion,Jeans,4,1950,2,Debit Card,Delivered,5,6
+1114,23-11-2026,Rohit Verma,Chandigarh,Chandigarh,Beauty,Perfume,1,851,17,UPI,Delivered,3,4
+1115,19-01-2026,Sneha Patel,Pune,Maharashtra,Beauty,Face Wash,1,1702,3,Debit Card,Delivered,4,5
+1116,20-09-2026,Meera Menon,Chennai,Tamil Nadu,Grocery,Wheat Flour,1,500,21,Debit Card,Delivered,4,3
+1117,05-01-2026,Priya Sharma,Lucknow,Uttar Pradesh,Grocery,Cooking Oil,3,1939,14,Wallet,Delivered,4,7
+1118,20-08-2026,Riya Patel,Mumbai,Maharashtra,Beauty,Shampoo,3,986,13,Credit Card,Delivered,5,2
+1119,07-06-2026,Arjun Singh,Thiruvananthapuram,Kerala,Electronics,Earbuds,5,1330,18,UPI,Delivered,5,5
+1120,28-10-2026,Aditya Singh,Kozhikode,Kerala,Electronics,USB Cable,2,1867,18,COD,Shipped,,5
+1121,25-12-2026,Akash Nair,Ahmedabad,Gujarat,Beauty,Shampoo,3,986,25,Net Banking,Delivered,5,7
+1122,13-05-2026,Nikhil Sharma,Indore,Madhya Pradesh,Grocery,Cooking Oil,4,1939,17,Credit Card,Returned,3,
+1123,19-06-2026,Pooja Gupta,Bhubaneswar,Odisha,Home & Kitchen,Pressure Cooker,4,637,28,COD,Delivered,5,2
+1124,12-11-2026,Vivek Rao,Bengaluru,Karnataka,Electronics,Earbuds,5,1330,14,Debit Card,Delivered,3,2
+1125,27-10-2026,Aisha Khan,Mumbai,Maharashtra,#N/A,Kurti,2,#N/A,9,Credit Card,Delivered,5,4
+1126,07-10-2026,Riya Patel,Guwahati,Assam,Grocery,Salt,3,270,30,COD,Delivered,4,3
+1127,30-03-2026,Aisha Khan,Hyderabad,Telangana,Electronics,Power Bank,1,404,4,COD,Delivered,5,3
+1128,09-07-2026,Arjun Singh,Thiruvananthapuram,Kerala,Fashion,Jeans,5,1950,30,Debit Card,Delivered,3,5
+1129,01-02-2026,Arjun Singh,Kochi,Not Found,Electronics,USB Cable,4,1867,23,UPI,Delivered,4,2
+1130,16-05-2026,Pooja Gupta,Thiruvananthapuram,Kerala,Fashion,Leggings,4,1756,13,UPI,Delivered,3,7
+1131,09-02-2026,Vivek Rao,Pune,Maharashtra,Electronics,Power Bank,4,404,28,COD,Delivered,4,2
+1132,24-12-2026,Vivek Rao,Kochi,Not Found,Fashion,Saree,4,400,17,Wallet,Delivered,5,2
+1133,25-11-2026,Rohit Verma,Hyderabad,Telangana,Beauty,Shampoo,1,986,12,UPI,Shipped,,5
+1134,19-01-2026,Pooja Gupta,Guwahati,Assam,Grocery,Rice 5kg,4,202,10,Credit Card,Cancelled,3,
+1135,13-02-2026,Divya Iyer,Jaipur,Rajasthan,Beauty,Face Wash,3,1702,9,UPI,Cancelled,3,
+1136,13-02-2026,Nikhil Sharma,Coimbatore,Tamil Nadu,Home & Kitchen,Mixer,3,1200,0,UPI,Delivered,3,3
+1137,06-09-2026,Lakshmi Nair,Thiruvananthapuram,Kerala,Beauty,Moisturizer,1,132,22,UPI,Cancelled,1,
+1138,30-03-2026,Rohit Verma,Chandigarh,Chandigarh,Fashion,Jeans,2,1950,0,Credit Card,Shipped,,4
+1139,21-11-2026,Priya Sharma,Bengaluru,Karnataka,Electronics,USB Cable,4,1867,14,UPI,Processing,,
+1140,26-04-2026,Pooja Gupta,Visakhapatnam,Andhra Pradesh,Electronics,Smart Watch,3,1301,27,COD,Returned,2,
+1141,16-05-2026,Anjali Nair,Jaipur,Rajasthan,Grocery,Cooking Oil,1,1939,6,COD,Delivered,5,7
+1142,08-02-2026,Rohit Verma,Guwahati,Assam,Fashion,Leggings,1,1756,23,Credit Card,Returned,1,
+1143,04-08-2026,Vivek Rao,Kozhikode,Kerala,Fashion,T-Shirt,2,700,25,Credit Card,Returned,3,
+1144,07-02-2026,Lakshmi Nair,Patna,Bihar,Electronics,Smart Watch,2,1301,7,Debit Card,Delivered,5,4
+1145,17-12-2026,Priya Sharma,Thiruvananthapuram,Kerala,Fashion,Jeans,5,1950,9,COD,Delivered,5,5
+1146,15-06-2026,Sanjay Kumar,Kozhikode,Kerala,Electronics,Earbuds,4,1330,1,Credit Card,Delivered,3,3
+1147,28-10-2026,Vivek Rao,Patna,Bihar,Beauty,Lipstick,3,1658,22,UPI,Delivered,4,7
+1148,22-10-2026,Arjun Singh,Chennai,Tamil Nadu,Home & Kitchen,Pressure Cooker,3,637,12,COD,Shipped,,1
+1149,29-01-2026,Lakshmi Nair,Coimbatore,Tamil Nadu,Electronics,Smart Watch,4,1301,8,Net Banking,Delivered,4,5
+1150,04-08-2026,Rahul Kumar,Bengaluru,Karnataka,Electronics,USB Cable,2,1867,14,Debit Card,Shipped,,2
+1151,18-12-2026,Sanjay Kumar,Bhubaneswar,Odisha,Grocery,Rice 5kg,5,202,16,Wallet,Delivered,5,6
+1152,18-06-2026,Anjali Nair,Kozhikode,Kerala,Fashion,Jeans,4,1950,17,Debit Card,Delivered,4,6
+1153,14-01-2026,Sanjay Kumar,Chennai,Tamil Nadu,Grocery,Salt,1,270,16,COD,Delivered,5,3
+1154,18-12-2026,Rohit Verma,Chennai,Tamil Nadu,Home & Kitchen,Storage Box,4,965,0,COD,Delivered,4,3
+1155,23-05-2026,Anjali Nair,Hyderabad,Telangana,Electronics,Bluetooth Speaker,2,1282,28,COD,Delivered,5,7
+1156,11-06-2026,Aisha Khan,Mumbai,Maharashtra,Fashion,Leggings,5,1756,16,Debit Card,Cancelled,2,
+1157,06-11-2026,Anu Joseph,Jaipur,Rajasthan,Home & Kitchen,Storage Box,3,965,11,Wallet,Delivered,4,7
+1158,01-07-2026,Priya Sharma,Lucknow,Uttar Pradesh,Grocery,Rice 5kg,2,202,6,Credit Card,Delivered,4,6
+1159,22-04-2026,Neha Das,Thiruvananthapuram,Kerala,Home & Kitchen,Mixer,5,1200,12,UPI,Returned,1,
+1160,16-02-2026,Nikhil Sharma,Bengaluru,Karnataka,Home & Kitchen,Water Bottle,5,270,22,UPI,Delivered,3,3
+1161,31-05-2026,Arjun Singh,Kozhikode,Kerala,Beauty,Lipstick,5,1658,6,UPI,Delivered,3,3
+1162,04-05-2026,Nikhil Sharma,Kochi,Not Found,,Bluetooth Speaker,5,1282,2,Credit Card,Delivered,3,3
+1163,14-07-2026,Rahul Kumar,Ahmedabad,Gujarat,Electronics,Bluetooth Speaker,3,1282,18,Net Banking,Cancelled,3,
+1164,28-09-2026,Neha Das,Chandigarh,Chandigarh,Fashion,Leggings,2,1756,1,COD,Returned,2,
+1165,20-05-2026,Sanjay Kumar,Patna,Bihar,Home & Kitchen,Water Bottle,3,270,22,Net Banking,Processing,,
+1166,26-04-2026,Rohit Verma,Mysuru,Karnataka,Electronics,Earbuds,2,1330,6,Debit Card,Delivered,4,3
+1167,19-12-2026,Divya Iyer,Chandigarh,Chandigarh,Fashion,T-Shirt,5,700,25,UPI,Delivered,3,2
+1168,17-06-2026,Arjun Singh,Jaipur,Rajasthan,Beauty,Sunscreen,5,189,27,Wallet,Cancelled,3,
+1169,24-12-2026,Nikhil Sharma,Patna,Bihar,Home & Kitchen,Storage Box,2,965,10,UPI,Delivered,5,4
+1170,29-04-2026,Lakshmi Nair,Bhubaneswar,Odisha,Beauty,Face Wash,5,1702,20,UPI,Cancelled,2,
+1171,24-08-2026,Pooja Gupta,Mysuru,Karnataka,Home & Kitchen,Lunch Box,1,561,7,COD,Delivered,5,3
+1172,02-05-2026,Riya Patel,Kochi,Not Found,Beauty,Sunscreen,5,189,8,UPI,Delivered,5,6
+1173,17-07-2026,Lakshmi Nair,Kozhikode,Kerala,Grocery,Tea Powder,2,893,8,Debit Card,Shipped,,2
+1174,28-04-2026,Meera Menon,Pune,Maharashtra,Home & Kitchen,Water Bottle,3,270,26,Debit Card,Shipped,,5
+1175,29-08-2026,Akash Nair,Mumbai,Maharashtra,Home & Kitchen,Water Bottle,2,270,20,Wallet,Delivered,5,7
+1176,17-05-2026,Nikhil Sharma,Lucknow,Uttar Pradesh,Electronics,Earbuds,3,1330,14,Wallet,Delivered,4,7
+1177,26-01-2026,Kiran Reddy,Mumbai,Maharashtra,Home & Kitchen,Mixer,1,1200,0,Wallet,Shipped,,2
+1178,03-09-2026,Rahul Kumar,Mumbai,Maharashtra,Beauty,Lipstick,4,1658,20,Credit Card,Shipped,,3
+1179,10-02-2026,Aditya Singh,Jaipur,Rajasthan,Grocery,Cooking Oil,1,1939,9,Debit Card,Delivered,5,7
+1180,16-07-2026,Divya Iyer,Chennai,Tamil Nadu,Beauty,Sunscreen,4,189,21,COD,Shipped,,2
+1181,16-10-2026,Aditya Singh,Visakhapatnam,Andhra Pradesh,Electronics,Bluetooth Speaker,3,1282,3,Debit Card,Cancelled,2,
+1182,15-05-2026,Divya Iyer,Thiruvananthapuram,Kerala,Home & Kitchen,Pressure Cooker,4,637,1,Credit Card,Returned,3,
+1183,18-10-2026,Anjali Nair,Kochi,Not Found,Grocery,Wheat Flour,5,500,5,UPI,Cancelled,2,
+1184,10-05-2026,Rahul Kumar,Pune,Maharashtra,Beauty,Shampoo,5,986,5,UPI,Cancelled,2,
+1185,13-05-2026,Riya Patel,Guwahati,Assam,Electronics,Earbuds,1,1330,6,COD,Shipped,,5
+1186,21-10-2026,Riya Patel,Delhi,Delhi,Fashion,Saree,5,400,26,Debit Card,Delivered,3,6
+1187,05-09-2026,Priya Sharma,Chennai,Tamil Nadu,Electronics,Smart Watch,4,1301,21,Debit Card,Delivered,4,6
+1188,30-01-2026,Priya Sharma,Lucknow,Uttar Pradesh,Fashion,T-Shirt,2,700,10,Credit Card,Delivered,3,4
+1189,06-08-2026,Rohit Verma,Chennai,Tamil Nadu,Electronics,Power Bank,1,404,25,Debit Card,Shipped,,2
+1190,06-12-2026,Anjali Nair,Ahmedabad,Gujarat,Beauty,Shampoo,3,986,30,UPI,Delivered,5,4
+1191,18-02-2026,Nikhil Sharma,Thiruvananthapuram,Kerala,Beauty,Moisturizer,4,132,22,Credit Card,Delivered,5,5
+1192,10-09-2026,Vivek Rao,Coimbatore,Tamil Nadu,Electronics,USB Cable,2,1867,8,Net Banking,Delivered,4,4
+1193,20-01-2026,Rahul Kumar,Ahmedabad,Gujarat,Grocery,Rice 5kg,4,202,11,Wallet,Processing,,
+1194,24-03-2026,Pooja Gupta,Thiruvananthapuram,Kerala,Fashion,Saree,2,400,16,Net Banking,Delivered,5,2
+1195,23-07-2026,Riya Patel,Delhi,Delhi,Beauty,Lipstick,4,1658,23,Net Banking,Returned,1,
+1196,13-07-2026,Sanjay Kumar,Kozhikode,Kerala,Beauty,Perfume,1,851,0,Wallet,Delivered,4,5
+1197,14-06-2026,Pooja Gupta,Delhi,Delhi,Home & Kitchen,Water Bottle,4,270,15,Credit Card,Delivered,4,4
+1198,19-07-2026,Nikhil Sharma,Pune,Maharashtra,Fashion,Saree,4,400,21,Credit Card,Returned,2,
+1199,10-04-2026,Rohit Verma,Chennai,Tamil Nadu,Grocery,Cooking Oil,3,1939,23,Credit Card,Returned,2,
+1200,20-11-2026,Priya Sharma,Guwahati,Assam,Home & Kitchen,Water Bottle,5,270,5,Credit Card,Shipped,,5
+1201,16-08-2026,Sanjay Kumar,Jaipur,Rajasthan,Home & Kitchen,Storage Box,1,965,2,Net Banking,Delivered,3,6
+1202,26-08-2026,Riya Patel,Bengaluru,Karnataka,#N/A,Kurti,1,#N/A,16,Net Banking,Delivered,3,5
+1203,05-10-2026,Meera Menon,Chennai,Tamil Nadu,Fashion,T-Shirt,2,700,7,Debit Card,Delivered,5,6
+1204,15-07-2026,Nikhil Sharma,Guwahati,Assam,Fashion,Shirt,1,765,26,Net Banking,Shipped,,3
+1205,23-07-2026,Rohit Verma,Kozhikode,Kerala,Grocery,Cooking Oil,1,1939,4,UPI,Delivered,5,4
+1206,11-09-2026,Aisha Khan,Jaipur,Rajasthan,Fashion,T-Shirt,4,700,17,Wallet,Delivered,4,5
+1207,12-05-2026,Divya Iyer,Coimbatore,Tamil Nadu,Fashion,Saree,3,400,17,Wallet,Shipped,,2
+1208,07-11-2026,Divya Iyer,Thiruvananthapuram,Kerala,Home & Kitchen,Mixer,1,1200,8,Net Banking,Returned,3,
+1209,19-03-2026,Priya Sharma,Indore,Madhya Pradesh,Beauty,Shampoo,4,986,28,Net Banking,Cancelled,2,
+1210,04-05-2026,Aditya Singh,Mysuru,Karnataka,Home & Kitchen,Water Bottle,4,270,6,Net Banking,Processing,,
+1211,15-01-2026,Priya Sharma,Patna,Bihar,Home & Kitchen,Knife Set,3,871,10,Wallet,Shipped,,1
+1212,04-02-2026,Nikhil Sharma,Coimbatore,Tamil Nadu,Home & Kitchen,Knife Set,2,871,2,Credit Card,Returned,1,
+1213,23-04-2026,Neha Das,Hyderabad,Telangana,Fashion,Shirt,1,765,12,Wallet,Delivered,3,3
+1214,15-02-2026,Anu Joseph,Mumbai,Maharashtra,Electronics,Earbuds,5,1330,30,UPI,Returned,1,
+1215,29-07-2026,Riya Patel,Lucknow,Uttar Pradesh,Beauty,Sunscreen,5,189,22,Credit Card,Processing,,
+1216,07-05-2026,Rohit Verma,Ahmedabad,Gujarat,Grocery,Tea Powder,4,893,15,Net Banking,Delivered,3,3
+1217,28-11-2026,Kiran Reddy,Bhubaneswar,Odisha,Fashion,Leggings,1,1756,0,Net Banking,Delivered,5,2
+1218,10-01-2026,Aditya Singh,Kochi,Not Found,Beauty,Shampoo,2,986,22,COD,Processing,,
+1219,24-01-2026,Anu Joseph,Chennai,Tamil Nadu,Beauty,Face Wash,1,1702,22,COD,Delivered,5,7
+1220,02-06-2026,Riya Patel,Mumbai,Maharashtra,Electronics,Bluetooth Speaker,1,1282,14,Net Banking,Processing,,
+1221,23-02-2026,Meera Menon,Hyderabad,Telangana,Home & Kitchen,Storage Box,2,965,10,Wallet,Returned,2,
+1222,11-04-2026,Pooja Gupta,Chandigarh,Chandigarh,Home & Kitchen,Lunch Box,5,561,24,Credit Card,Delivered,4,4
+1223,13-08-2026,Neha Das,Mysuru,Karnataka,Home & Kitchen,Pressure Cooker,3,637,16,Debit Card,Delivered,4,4
+1224,28-05-2026,Riya Patel,Thiruvananthapuram,Kerala,Fashion,Jeans,2,1950,15,Debit Card,Shipped,,1
+1225,12-03-2026,Rohit Verma,Pune,Maharashtra,Home & Kitchen,Knife Set,4,871,12,Debit Card,Cancelled,1,
+1226,04-03-2026,Vivek Rao,Kozhikode,Kerala,Fashion,Saree,5,400,21,Wallet,Delivered,5,4
+1227,04-06-2026,Rohit Verma,Patna,Bihar,Home & Kitchen,Knife Set,5,871,30,UPI,Cancelled,3,
+1228,03-10-2026,Aisha Khan,Chennai,Tamil Nadu,Electronics,Earbuds,4,1330,1,UPI,Delivered,3,2
+1229,25-12-2026,Akash Nair,Pune,Maharashtra,Grocery,Tea Powder,5,893,7,COD,Delivered,4,2
+1230,10-10-2026,Rohit Verma,Visakhapatnam,Andhra Pradesh,Fashion,T-Shirt,3,700,9,Net Banking,Processing,,
+1231,23-09-2026,Sneha Patel,Chandigarh,Chandigarh,Home & Kitchen,Mixer,2,1200,0,Net Banking,Delivered,5,5
+1232,12-09-2026,Sanjay Kumar,Hyderabad,Telangana,Grocery,Salt,1,270,18,UPI,Shipped,,5
+1233,06-12-2026,Riya Patel,Kochi,Not Found,Beauty,Face Wash,4,1702,0,COD,Delivered,5,2
+1234,29-07-2026,Divya Iyer,Mumbai,Maharashtra,Grocery,Salt,2,270,28,Credit Card,Delivered,4,6
+1235,17-03-2026,Anu Joseph,Coimbatore,Tamil Nadu,Home & Kitchen,Knife Set,1,871,26,UPI,Delivered,5,2
+1236,26-08-2026,Lakshmi Nair,Guwahati,Assam,Beauty,Face Wash,3,1702,23,Debit Card,Cancelled,1,
+1237,03-07-2026,Anu Joseph,Coimbatore,Tamil Nadu,Beauty,Perfume,4,851,5,Credit Card,Shipped,,5
+1238,10-09-2026,Divya Iyer,Patna,Bihar,Grocery,Rice 5kg,4,202,24,COD,Processing,,
+1239,21-04-2026,Rohit Verma,Ahmedabad,Gujarat,Electronics,Mobile Charger,4,1897,1,Net Banking,Cancelled,1,
+1240,30-01-2026,Sanjay Kumar,Mumbai,Maharashtra,Beauty,Lipstick,3,1658,13,Credit Card,Delivered,3,5
+1241,28-07-2026,Riya Patel,Lucknow,Uttar Pradesh,Electronics,Earbuds,1,1330,7,UPI,Delivered,5,5
+1242,31-08-2026,Aditya Singh,Visakhapatnam,Andhra Pradesh,Home & Kitchen,Water Bottle,2,270,26,Net Banking,Processing,,
+1243,06-06-2026,Nikhil Sharma,Pune,Maharashtra,Electronics,USB Cable,5,1867,7,Credit Card,Cancelled,2,
+1244,24-04-2026,Sanjay Kumar,Kochi,Not Found,Beauty,Perfume,1,851,20,COD,Cancelled,2,
+1245,19-08-2026,Sneha Patel,Mysuru,Karnataka,Grocery,Sugar,3,408,17,Wallet,Delivered,3,4
+1246,23-07-2026,Anjali Nair,Hyderabad,Telangana,Home & Kitchen,Water Bottle,1,270,1,Net Banking,Delivered,3,4
+1247,06-10-2026,Kiran Reddy,Patna,Bihar,Fashion,Leggings,4,1756,8,Credit Card,Delivered,4,7
+1248,17-05-2026,Sneha Patel,Pune,Maharashtra,Home & Kitchen,Lunch Box,5,561,13,Wallet,Delivered,5,4
+1249,19-10-2026,Aisha Khan,Guwahati,Assam,#N/A,Kurti,4,#N/A,16,Debit Card,Delivered,3,3
+1250,18-08-2026,Sanjay Kumar,Chennai,Tamil Nadu,Home & Kitchen,Pressure Cooker,4,637,23,Debit Card,Delivered,5,5
+1251,15-10-2026,Arjun Singh,Delhi,Delhi,Fashion,Shirt,3,765,8,Wallet,Cancelled,1,
+1252,22-06-2026,Rahul Kumar,Kochi,Not Found,Beauty,Shampoo,1,986,15,Credit Card,Processing,,
+1253,13-06-2026,Aisha Khan,Coimbatore,Tamil Nadu,Fashion,Leggings,2,1756,12,Net Banking,Processing,,
+1254,02-06-2026,Arjun Singh,Bhubaneswar,Odisha,Home & Kitchen,Storage Box,2,965,26,Net Banking,Cancelled,2,
+1255,10-06-2026,Aditya Singh,Chandigarh,Chandigarh,Grocery,Sugar,1,408,6,UPI,Cancelled,2,
+1256,25-01-2026,Arjun Singh,Mumbai,Maharashtra,Beauty,Shampoo,4,986,25,Net Banking,Delivered,4,7
+1257,09-06-2026,Vivek Rao,Visakhapatnam,Andhra Pradesh,Electronics,Bluetooth Speaker,5,1282,25,Wallet,Delivered,5,4
+1258,09-04-2026,Priya Sharma,Jaipur,Rajasthan,Electronics,USB Cable,5,1867,0,UPI,Shipped,,3
+1259,04-11-2026,Rohit Verma,Thiruvananthapuram,Kerala,Electronics,Smart Watch,2,1301,6,Debit Card,Delivered,4,4
+1260,24-03-2026,Kiran Reddy,Indore,Madhya Pradesh,Grocery,Cooking Oil,4,1939,29,Net Banking,Delivered,4,7
+1261,19-04-2026,Nikhil Sharma,Patna,Bihar,Fashion,Shirt,2,765,29,Net Banking,Delivered,3,7
+1262,11-01-2026,Priya Sharma,Patna,Bihar,Beauty,Shampoo,3,986,9,COD,Delivered,5,2
+1263,19-07-2026,Aditya Singh,Mysuru,Karnataka,Electronics,Power Bank,2,404,9,Net Banking,Delivered,5,2
+1264,21-10-2026,Aditya Singh,Guwahati,Assam,Beauty,Shampoo,2,986,12,COD,Delivered,3,5
+1265,17-12-2026,Rohit Verma,Coimbatore,Tamil Nadu,Grocery,Sugar,4,408,7,UPI,Processing,,
+1266,22-03-2026,Divya Iyer,Chennai,Tamil Nadu,Electronics,USB Cable,3,1867,10,UPI,Delivered,3,6
+1267,22-07-2026,Divya Iyer,Pune,Maharashtra,Beauty,Lipstick,1,1658,0,Credit Card,Delivered,3,4
+1268,05-05-2026,Rahul Kumar,Kochi,Not Found,Grocery,Rice 5kg,4,202,4,COD,Delivered,4,5
+1269,25-01-2026,Aditya Singh,Bhubaneswar,Odisha,Home & Kitchen,Mixer,2,1200,13,Credit Card,Delivered,5,7
+1270,12-08-2026,Riya Patel,Patna,Bihar,Grocery,Salt,5,270,15,COD,Delivered,4,5
+1271,28-08-2026,Riya Patel,Bhubaneswar,Odisha,Home & Kitchen,Lunch Box,2,561,3,Wallet,Shipped,,5
+1272,11-04-2026,Kiran Reddy,Pune,Maharashtra,Home & Kitchen,Water Bottle,3,270,19,COD,Delivered,5,5
+1273,13-08-2026,Pooja Gupta,Lucknow,Uttar Pradesh,Beauty,Moisturizer,3,132,27,UPI,Delivered,3,7
+1274,14-04-2026,Rohit Verma,Jaipur,Rajasthan,Beauty,Sunscreen,3,189,26,Credit Card,Shipped,,5
+1275,25-06-2026,Anu Joseph,Mumbai,Maharashtra,Home & Kitchen,Water Bottle,3,270,30,Wallet,Shipped,,4
+1276,24-09-2026,Vivek Rao,Indore,Madhya Pradesh,Fashion,Shirt,2,765,25,Credit Card,Shipped,,5
+1277,07-06-2026,Anu Joseph,Coimbatore,Tamil Nadu,Electronics,Power Bank,2,404,21,Debit Card,Delivered,5,2
+1278,21-03-2026,Divya Iyer,Pune,Maharashtra,Home & Kitchen,Water Bottle,5,270,0,Net Banking,Delivered,5,5
+1279,17-06-2026,Anjali Nair,Delhi,Delhi,Grocery,Rice 5kg,1,202,11,Credit Card,Delivered,4,5
+1280,16-02-2026,Lakshmi Nair,Ahmedabad,Gujarat,Electronics,Smart Watch,3,1301,2,Wallet,Delivered,5,7
+1281,19-02-2026,Aisha Khan,Guwahati,Assam,Fashion,T-Shirt,2,700,24,UPI,Returned,3,
+1282,14-06-2026,Riya Patel,Lucknow,Uttar Pradesh,Home & Kitchen,Pressure Cooker,2,637,21,Wallet,Delivered,4,7
+1283,04-11-2026,Aisha Khan,Chennai,Tamil Nadu,Fashion,Shirt,3,765,20,Net Banking,Cancelled,1,
+1284,19-09-2026,Akash Nair,Hyderabad,Telangana,Beauty,Lipstick,2,1658,29,Debit Card,Delivered,4,3
+1285,08-11-2026,Rahul Kumar,Coimbatore,Tamil Nadu,Beauty,Perfume,4,851,28,Wallet,Delivered,5,7
+1286,19-07-2026,Vivek Rao,Visakhapatnam,Andhra Pradesh,Beauty,Face Wash,3,1702,11,COD,Delivered,5,3
+1287,28-09-2026,Aditya Singh,Delhi,Delhi,Electronics,USB Cable,4,1867,4,Wallet,Returned,3,
+1288,25-10-2026,Nikhil Sharma,Ahmedabad,Gujarat,Beauty,Sunscreen,4,189,1,UPI,Shipped,,3
+1289,30-08-2026,Pooja Gupta,Ahmedabad,Gujarat,Home & Kitchen,Mixer,2,1200,14,Wallet,Cancelled,3,
+1290,10-05-2026,Arjun Singh,Bhubaneswar,Odisha,Fashion,Shirt,4,765,20,Wallet,Processing,,
+1291,08-05-2026,Riya Patel,Mysuru,Karnataka,Home & Kitchen,Mixer,5,1200,26,UPI,Shipped,,1
+1292,07-04-2026,Akash Nair,Guwahati,Assam,Grocery,Tea Powder,5,893,5,COD,Delivered,3,4
+1293,01-05-2026,Sneha Patel,Thiruvananthapuram,Kerala,Grocery,Rice 5kg,4,202,29,UPI,Shipped,,4
+1294,18-06-2026,Vivek Rao,Thiruvananthapuram,Kerala,Beauty,Sunscreen,4,189,19,UPI,Delivered,5,5
+1295,26-09-2026,Lakshmi Nair,Kozhikode,Kerala,Home & Kitchen,Mixer,4,1200,4,Debit Card,Delivered,4,7
+1296,21-09-2026,Pooja Gupta,Visakhapatnam,Andhra Pradesh,Electronics,Power Bank,1,404,8,Net Banking,Shipped,,5
+1297,14-09-2026,Divya Iyer,Chandigarh,Chandigarh,Electronics,Mobile Charger,1,1897,18,Debit Card,Delivered,5,7
+1298,21-07-2026,Divya Iyer,Hyderabad,Telangana,Beauty,Moisturizer,2,132,13,COD,Delivered,3,3
+1299,29-04-2026,Kiran Reddy,Thiruvananthapuram,Kerala,Home & Kitchen,Pressure Cooker,5,637,16,Net Banking,Delivered,3,2
+1300,18-11-2026,Divya Iyer,Visakhapatnam,Andhra Pradesh,Home & Kitchen,Water Bottle,4,270,8,Net Banking,Delivered,5,2
+1301,30-01-2026,Priya Sharma,Kochi,Not Found,Electronics,USB Cable,1,1867,4,COD,Delivered,4,5
+1302,28-04-2026,Rohit Verma,Patna,Bihar,Home & Kitchen,Storage Box,1,965,12,COD,Cancelled,1,
+1303,13-02-2026,Akash Nair,Mumbai,Maharashtra,Electronics,USB Cable,5,1867,2,Wallet,Shipped,,2
+1304,11-08-2026,Aisha Khan,Kozhikode,Kerala,Grocery,Tea Powder,4,893,16,Credit Card,Cancelled,1,
+1305,26-12-2026,Vivek Rao,Indore,Madhya Pradesh,Grocery,Rice 5kg,3,202,0,Wallet,Delivered,5,2
+1306,05-11-2026,Divya Iyer,Chennai,Tamil Nadu,Grocery,Rice 5kg,1,202,14,UPI,Delivered,5,3
+1307,25-09-2026,Priya Sharma,Chandigarh,Chandigarh,Home & Kitchen,Knife Set,4,871,20,Net Banking,Processing,,
+1308,09-07-2026,Neha Das,Guwahati,Assam,Beauty,Moisturizer,2,132,19,UPI,Delivered,3,4
+1309,07-11-2026,Riya Patel,Patna,Bihar,Home & Kitchen,Water Bottle,2,270,13,Debit Card,Delivered,4,7
+1310,26-01-2026,Vivek Rao,Mumbai,Maharashtra,Electronics,Earbuds,3,1330,4,UPI,Cancelled,3,
+1311,24-06-2026,Lakshmi Nair,Delhi,Delhi,Fashion,Saree,3,400,17,Credit Card,Delivered,3,7
+1312,12-12-2026,Vivek Rao,Bengaluru,Karnataka,Grocery,Wheat Flour,5,500,18,COD,Processing,,
+1313,08-12-2026,Rahul Kumar,Thiruvananthapuram,Kerala,Fashion,Leggings,4,1756,2,UPI,Returned,3,
+1314,28-03-2026,Riya Patel,Indore,Madhya Pradesh,Grocery,Sugar,3,408,14,COD,Shipped,,1
+1315,02-01-2026,Arjun Singh,Pune,Maharashtra,Grocery,Cooking Oil,3,1939,9,UPI,Delivered,4,6
+1316,30-12-2026,Pooja Gupta,Ahmedabad,Gujarat,Grocery,Sugar,5,408,0,Net Banking,Delivered,3,4
+1317,10-11-2026,Anu Joseph,Thiruvananthapuram,Kerala,Home & Kitchen,Mixer,4,1200,0,Credit Card,Delivered,3,6
+1318,07-10-2026,Aisha Khan,Visakhapatnam,Andhra Pradesh,Beauty,Lipstick,4,1658,27,COD,Returned,3,
+1319,17-11-2026,Aditya Singh,Ahmedabad,Gujarat,Beauty,Shampoo,3,986,25,Credit Card,Returned,3,
+1320,03-02-2026,Priya Sharma,Mysuru,Karnataka,Home & Kitchen,Lunch Box,4,561,9,COD,Shipped,,3
+1321,26-03-2026,Rahul Kumar,Coimbatore,Tamil Nadu,Home & Kitchen,Knife Set,5,871,1,Credit Card,Processing,,
+1322,23-08-2026,Nikhil Sharma,Patna,Bihar,Beauty,Face Wash,5,1702,30,Net Banking,Delivered,5,5
+1323,10-07-2026,Neha Das,Ahmedabad,Gujarat,Beauty,Lipstick,4,1658,5,Debit Card,Shipped,,3
+1324,26-07-2026,Priya Sharma,Guwahati,Assam,Home & Kitchen,Lunch Box,5,561,12,Debit Card,Delivered,5,3
+1325,21-01-2026,Rohit Verma,Delhi,Delhi,Fashion,T-Shirt,1,700,21,Net Banking,Delivered,4,3
+1326,11-04-2026,Nikhil Sharma,Chennai,Tamil Nadu,Fashion,T-Shirt,5,700,28,Net Banking,Shipped,,1
+1327,11-12-2026,Nikhil Sharma,Visakhapatnam,Andhra Pradesh,Beauty,Sunscreen,2,189,15,Debit Card,Delivered,3,7
+1328,23-08-2026,Arjun Singh,Chandigarh,Chandigarh,Electronics,Smart Watch,5,1301,22,Credit Card,Processing,,
+1329,22-02-2026,Riya Patel,Visakhapatnam,Andhra Pradesh,Electronics,Earbuds,4,1330,30,Debit Card,Returned,1,
+1330,12-01-2026,Anu Joseph,Ahmedabad,Gujarat,Electronics,Mobile Charger,1,1897,6,Credit Card,Processing,,
+1331,14-12-2026,Nikhil Sharma,Chandigarh,Chandigarh,Grocery,Rice 5kg,1,202,18,Credit Card,Delivered,5,6
+1332,25-04-2026,Sneha Patel,Chandigarh,Chandigarh,Home & Kitchen,Knife Set,2,871,12,UPI,Delivered,3,4
+1333,22-05-2026,Aditya Singh,Thiruvananthapuram,Kerala,Home & Kitchen,Pressure Cooker,3,637,8,COD,Delivered,3,7
+1334,14-05-2026,Neha Das,Kozhikode,Kerala,Home & Kitchen,Mixer,1,1200,3,Credit Card,Returned,3,
+1335,17-05-2026,Sneha Patel,Kochi,Not Found,Fashion,Jeans,4,1950,17,Credit Card,Shipped,,4
+1336,10-02-2026,Vivek Rao,Chandigarh,Chandigarh,Beauty,Sunscreen,4,189,14,UPI,Delivered,4,5
+1337,24-10-2026,Sneha Patel,Thiruvananthapuram,Kerala,Beauty,Sunscreen,5,189,16,UPI,Cancelled,3,
+1338,13-06-2026,Lakshmi Nair,Pune,Maharashtra,Home & Kitchen,Pressure Cooker,5,637,18,Net Banking,Processing,,
+1339,27-08-2026,Rahul Kumar,Bhubaneswar,Odisha,Grocery,Cooking Oil,5,1939,17,Net Banking,Delivered,4,4
+1340,21-09-2026,Rahul Kumar,Bhubaneswar,Odisha,Beauty,Moisturizer,2,132,28,UPI,Cancelled,3,
+1341,27-09-2026,Akash Nair,Mumbai,Maharashtra,Home & Kitchen,Water Bottle,2,270,12,Net Banking,Delivered,3,3
+1342,21-05-2026,Rahul Kumar,Patna,Bihar,Grocery,Cooking Oil,3,1939,9,Credit Card,Shipped,,1
+1343,25-05-2026,Aditya Singh,Kochi,Not Found,Fashion,Jeans,2,1950,21,Wallet,Processing,,
+1344,07-04-2026,Neha Das,Jaipur,Rajasthan,Fashion,Leggings,4,1756,16,Wallet,Processing,,
+1345,14-09-2026,Anu Joseph,Mysuru,Karnataka,Fashion,Jeans,3,1950,30,Credit Card,Processing,,
+1346,07-05-2026,Aisha Khan,Coimbatore,Tamil Nadu,Grocery,Sugar,5,408,30,Credit Card,Returned,3,
+1347,26-10-2026,Anjali Nair,Ahmedabad,Gujarat,Electronics,Bluetooth Speaker,4,1282,2,Wallet,Shipped,,2
+1348,18-11-2026,Anu Joseph,Hyderabad,Telangana,Fashion,Shirt,4,765,22,COD,Delivered,5,2
+1349,16-05-2026,Sanjay Kumar,Kozhikode,Kerala,Beauty,Shampoo,3,986,24,UPI,Delivered,4,3
+1350,06-11-2026,Neha Das,Kozhikode,Kerala,Electronics,Earbuds,5,1330,24,Credit Card,Delivered,5,3
+1351,08-04-2026,Pooja Gupta,Patna,Bihar,Electronics,Earbuds,1,1330,12,UPI,Returned,2,
+1352,30-08-2026,Lakshmi Nair,Kozhikode,Kerala,Beauty,Moisturizer,2,132,8,Net Banking,Returned,1,
+1353,19-10-2026,Divya Iyer,Bhubaneswar,Odisha,Beauty,Face Wash,5,1702,17,Wallet,Delivered,3,3
+1354,18-05-2026,Akash Nair,Chandigarh,Chandigarh,Beauty,Perfume,3,851,16,Debit Card,Shipped,,4
+1355,15-08-2026,Divya Iyer,Kochi,Not Found,Fashion,Jeans,2,1950,22,Net Banking,Delivered,5,5
+1356,26-02-2026,Neha Das,Ahmedabad,Gujarat,Beauty,Lipstick,1,1658,0,Credit Card,Delivered,5,5
+1357,31-03-2026,Pooja Gupta,Pune,Maharashtra,Fashion,Jeans,5,1950,21,Debit Card,Delivered,4,4
+1358,17-03-2026,Meera Menon,Ahmedabad,Gujarat,Grocery,Sugar,2,408,11,Wallet,Shipped,,4
+1359,13-04-2026,Anu Joseph,Chennai,Tamil Nadu,Grocery,Sugar,2,408,20,Net Banking,Delivered,5,3
+1360,29-12-2026,Neha Das,Mysuru,Karnataka,Home & Kitchen,Lunch Box,5,561,24,UPI,Returned,2,
+1361,20-06-2026,Nikhil Sharma,Thiruvananthapuram,Kerala,Fashion,Saree,1,400,26,Debit Card,Delivered,4,5
+1362,06-03-2026,Vivek Rao,Mysuru,Karnataka,Beauty,Lipstick,4,1658,5,COD,Returned,3,
+1363,30-06-2026,Riya Patel,Delhi,Delhi,Electronics,Mobile Charger,4,1897,26,Credit Card,Delivered,4,4
+1364,03-11-2026,Vivek Rao,Jaipur,Rajasthan,Home & Kitchen,Mixer,1,1200,18,Net Banking,Delivered,4,4
+1365,30-05-2026,Aditya Singh,Mumbai,Maharashtra,Beauty,Lipstick,4,1658,30,Wallet,Shipped,,5
+1366,28-11-2026,Aditya Singh,Visakhapatnam,Andhra Pradesh,Beauty,Perfume,1,851,5,COD,Delivered,5,4
+1367,26-07-2026,Vivek Rao,Guwahati,Assam,Grocery,Wheat Flour,4,500,18,Credit Card,Delivered,4,2
+1368,04-06-2026,Riya Patel,Lucknow,Uttar Pradesh,Electronics,Bluetooth Speaker,3,1282,11,Net Banking,Delivered,5,2
+1369,30-04-2026,Anjali Nair,Visakhapatnam,Andhra Pradesh,Fashion,T-Shirt,4,700,8,Wallet,Delivered,3,3
+1370,02-11-2026,Neha Das,Pune,Maharashtra,Grocery,Salt,1,270,15,Credit Card,Delivered,3,5
+1371,15-07-2026,Meera Menon,Thiruvananthapuram,Kerala,Grocery,Wheat Flour,2,500,13,COD,Processing,,
+1372,10-07-2026,Neha Das,Kozhikode,Kerala,Beauty,Perfume,4,851,15,Wallet,Delivered,3,3
+1373,09-07-2026,Anu Joseph,Bengaluru,Karnataka,Beauty,Perfume,5,851,24,UPI,Processing,,
+1374,07-09-2026,Lakshmi Nair,Indore,Madhya Pradesh,Fashion,T-Shirt,4,700,23,Debit Card,Processing,,
+1375,13-05-2026,Aisha Khan,Chandigarh,Chandigarh,Electronics,Smart Watch,3,1301,6,Debit Card,Processing,,
+1376,07-08-2026,Anjali Nair,Bhubaneswar,Odisha,Beauty,Moisturizer,2,132,27,Credit Card,Delivered,4,5
+1377,06-03-2026,Lakshmi Nair,Bhubaneswar,Odisha,Fashion,T-Shirt,2,700,29,Wallet,Delivered,3,7
+1378,18-09-2026,Sanjay Kumar,Hyderabad,Telangana,Grocery,Tea Powder,4,893,13,COD,Cancelled,2,
+1379,22-12-2026,Meera Menon,Thiruvananthapuram,Kerala,Electronics,Power Bank,2,404,0,UPI,Delivered,3,4
+1380,25-10-2026,Neha Das,Coimbatore,Tamil Nadu,Electronics,USB Cable,3,1867,18,Credit Card,Delivered,3,5
+1381,29-09-2026,Aisha Khan,Jaipur,Rajasthan,Beauty,Perfume,5,851,4,Net Banking,Processing,,
+1382,29-11-2026,Aditya Singh,Hyderabad,Telangana,Grocery,Rice 5kg,5,202,29,COD,Shipped,,5
+1383,12-09-2026,Divya Iyer,Chandigarh,Chandigarh,Electronics,Bluetooth Speaker,2,1282,25,Wallet,Delivered,4,7
+1384,25-02-2026,Lakshmi Nair,Indore,Madhya Pradesh,Grocery,Cooking Oil,5,1939,30,Net Banking,Delivered,4,6
+1385,07-05-2026,Sanjay Kumar,Bhubaneswar,Odisha,Home & Kitchen,Lunch Box,4,561,4,COD,Delivered,3,6
+1386,20-05-2026,Aditya Singh,Bengaluru,Karnataka,Electronics,Smart Watch,4,1301,2,Net Banking,Delivered,4,5
+1387,15-09-2026,Vivek Rao,Chennai,Tamil Nadu,Home & Kitchen,Knife Set,3,871,6,Credit Card,Cancelled,3,
+1388,30-01-2026,Aisha Khan,Ahmedabad,Gujarat,Electronics,Power Bank,3,404,21,Net Banking,Delivered,5,3
+1389,05-09-2026,Rahul Kumar,Patna,Bihar,Home & Kitchen,Storage Box,1,965,4,COD,Delivered,3,5
+1390,13-08-2026,Anu Joseph,Hyderabad,Telangana,Electronics,Mobile Charger,3,1897,25,Debit Card,Delivered,3,4
+1391,22-11-2026,Anu Joseph,Kozhikode,Kerala,Beauty,Lipstick,1,1658,10,Net Banking,Delivered,4,3
+1392,04-08-2026,Lakshmi Nair,Delhi,Delhi,Beauty,Shampoo,5,986,24,Wallet,Delivered,4,6
+1393,31-05-2026,Rohit Verma,Bhubaneswar,Odisha,Fashion,T-Shirt,3,700,18,Debit Card,Delivered,5,7
+1394,02-08-2026,Anu Joseph,Coimbatore,Tamil Nadu,Electronics,Smart Watch,2,1301,4,Net Banking,Returned,1,
+1395,09-05-2026,Aditya Singh,Hyderabad,Telangana,Home & Kitchen,Water Bottle,3,270,9,Debit Card,Returned,1,
+1396,25-10-2026,Rohit Verma,Patna,Bihar,Fashion,Leggings,5,1756,15,UPI,Shipped,,3
+1397,18-12-2026,Divya Iyer,Pune,Maharashtra,#N/A,Kurti,5,#N/A,13,Net Banking,Delivered,4,2
+1398,02-02-2026,Anjali Nair,Guwahati,Assam,Grocery,Cooking Oil,5,1939,4,Net Banking,Cancelled,1,
+1399,04-05-2026,Arjun Singh,Chennai,Tamil Nadu,Home & Kitchen,Lunch Box,2,561,3,Debit Card,Delivered,5,4
+1400,19-01-2026,Sanjay Kumar,Jaipur,Rajasthan,Grocery,Wheat Flour,2,500,7,COD,Returned,3,
+1401,12-04-2026,Vivek Rao,Delhi,Delhi,Electronics,Smart Watch,2,1301,21,Credit Card,Shipped,,1
+1402,04-05-2026,Anjali Nair,Thiruvananthapuram,Kerala,Electronics,Earbuds,4,1330,20,COD,Delivered,3,3
+1403,25-08-2026,Meera Menon,Lucknow,Uttar Pradesh,Home & Kitchen,Water Bottle,2,270,27,Debit Card,Delivered,4,6
+1404,24-01-2026,Aditya Singh,Chandigarh,Chandigarh,Beauty,Sunscreen,2,189,12,Wallet,Delivered,5,3
+1405,27-06-2026,Priya Sharma,Pune,Maharashtra,Grocery,Tea Powder,4,893,27,Wallet,Returned,3,
+1406,02-03-2026,Vivek Rao,Delhi,Delhi,Fashion,Leggings,3,1756,13,Debit Card,Delivered,3,3
+1407,25-02-2026,Anu Joseph,Thiruvananthapuram,Kerala,Home & Kitchen,Mixer,1,1200,4,COD,Shipped,,4
+1408,29-07-2026,Aditya Singh,Kozhikode,Kerala,Grocery,Salt,2,270,16,Net Banking,Cancelled,3,
+1409,04-02-2026,Akash Nair,Bengaluru,Karnataka,Home & Kitchen,Mixer,3,1200,30,COD,Returned,1,
+1410,02-04-2026,Pooja Gupta,Chennai,Tamil Nadu,Grocery,Sugar,2,408,6,UPI,Cancelled,1,
+1411,12-03-2026,Nikhil Sharma,Bengaluru,Karnataka,Grocery,Salt,1,270,30,Credit Card,Cancelled,2,
+1412,29-03-2026,Divya Iyer,Pune,Maharashtra,Beauty,Sunscreen,2,189,19,COD,Shipped,,4
+1413,06-11-2026,Meera Menon,Lucknow,Uttar Pradesh,Electronics,Smart Watch,5,1301,8,UPI,Delivered,4,6
+1414,20-08-2026,Rohit Verma,Chandigarh,Chandigarh,Beauty,Lipstick,4,1658,16,Wallet,Delivered,3,3
+1415,19-01-2026,Anu Joseph,Bhubaneswar,Odisha,Fashion,T-Shirt,1,700,1,Credit Card,Returned,1,
+1416,02-12-2026,Aditya Singh,Jaipur,Rajasthan,Grocery,Sugar,1,408,21,COD,Delivered,5,2
+1417,18-05-2026,Kiran Reddy,Kozhikode,Kerala,Beauty,Perfume,1,851,6,UPI,Delivered,4,4
+1418,16-04-2026,Aditya Singh,Kochi,Not Found,Beauty,Sunscreen,4,189,16,Debit Card,Delivered,5,6
+1419,13-10-2026,Nikhil Sharma,Hyderabad,Telangana,Beauty,Perfume,3,851,28,COD,Returned,2,
+1420,24-12-2026,Lakshmi Nair,Bengaluru,Karnataka,Fashion,T-Shirt,3,700,5,COD,Delivered,4,2
+1421,12-12-2026,Riya Patel,Mysuru,Karnataka,Home & Kitchen,Storage Box,1,965,19,Credit Card,Delivered,3,5
+1422,11-07-2026,Aisha Khan,Visakhapatnam,Andhra Pradesh,Grocery,Cooking Oil,4,1939,2,UPI,Delivered,3,6
+1423,12-10-2026,Sanjay Kumar,Visakhapatnam,Andhra Pradesh,Grocery,Cooking Oil,2,1939,8,Wallet,Delivered,3,7
+1424,09-09-2026,Sneha Patel,Visakhapatnam,Andhra Pradesh,Electronics,Power Bank,1,404,29,Net Banking,Delivered,4,5
+1425,25-04-2026,Sneha Patel,Chandigarh,Chandigarh,Home & Kitchen,Knife Set,1,871,7,Wallet,Cancelled,3,
+1426,01-10-2026,Aisha Khan,Chennai,Tamil Nadu,Beauty,Face Wash,4,1702,21,UPI,Shipped,,5
+1427,24-08-2026,Rahul Kumar,Guwahati,Assam,Electronics,Mobile Charger,3,1897,17,Wallet,Returned,1,
+1428,17-09-2026,Aditya Singh,Chennai,Tamil Nadu,Grocery,Tea Powder,3,893,22,UPI,Delivered,3,2
+1429,09-04-2026,Arjun Singh,Jaipur,Rajasthan,Home & Kitchen,Pressure Cooker,3,637,9,Debit Card,Shipped,,3
+1430,08-05-2026,Aditya Singh,Ahmedabad,Gujarat,Fashion,Shirt,2,765,5,COD,Delivered,5,6
+1431,01-10-2026,Aditya Singh,Indore,Madhya Pradesh,#N/A,Kurti,1,500,29,Wallet,Delivered,5,3
+1432,06-12-2026,Aditya Singh,Lucknow,Uttar Pradesh,Beauty,Perfume,2,851,18,UPI,Delivered,3,2
+1433,12-08-2026,Rohit Verma,Mumbai,Maharashtra,Home & Kitchen,Mixer,5,1200,12,Net Banking,Delivered,4,7
+1434,24-02-2026,Kiran Reddy,Jaipur,Rajasthan,Beauty,Moisturizer,1,132,24,Wallet,Delivered,4,2
+1435,15-02-2026,Aisha Khan,Kozhikode,Kerala,Grocery,Tea Powder,4,893,9,COD,Delivered,3,7
+1436,23-09-2026,Pooja Gupta,Guwahati,Assam,Home & Kitchen,Pressure Cooker,5,637,9,Wallet,Shipped,,1
+1437,28-12-2026,Rahul Kumar,Bhubaneswar,Odisha,Beauty,Moisturizer,1,132,9,UPI,Processing,,
+1438,19-02-2026,Sneha Patel,Bhubaneswar,Odisha,Home & Kitchen,Pressure Cooker,4,637,0,Debit Card,Delivered,5,5
+1439,07-12-2026,Riya Patel,Chandigarh,Chandigarh,Home & Kitchen,Lunch Box,4,561,9,UPI,Shipped,,5
+1440,29-01-2026,Anjali Nair,Mysuru,Karnataka,Beauty,Perfume,2,851,17,COD,Delivered,5,6
+1441,14-12-2026,Nikhil Sharma,Chandigarh,Chandigarh,Beauty,Lipstick,1,1658,3,Net Banking,Cancelled,3,
+1442,08-02-2026,Riya Patel,Hyderabad,Telangana,Fashion,T-Shirt,5,700,19,UPI,Delivered,3,3
+1443,22-05-2026,Aisha Khan,Pune,Maharashtra,Home & Kitchen,Storage Box,5,965,2,Credit Card,Processing,,
+1444,29-11-2026,Nikhil Sharma,Lucknow,Uttar Pradesh,Grocery,Tea Powder,4,893,7,Credit Card,Delivered,4,4
+1445,07-11-2026,Rahul Kumar,Patna,Bihar,Home & Kitchen,Water Bottle,3,270,11,Debit Card,Shipped,,4
+1446,13-11-2026,Vivek Rao,Mysuru,Karnataka,Home & Kitchen,Mixer,2,1200,27,UPI,Delivered,5,4
+1447,19-05-2026,Aditya Singh,Ahmedabad,Gujarat,Fashion,Jeans,1,1950,10,Net Banking,Delivered,4,5
+1448,22-08-2026,Rohit Verma,Thiruvananthapuram,Kerala,Grocery,Wheat Flour,2,500,7,COD,Delivered,3,7
+1449,25-11-2026,Priya Sharma,Bhubaneswar,Odisha,Beauty,Moisturizer,4,132,19,Debit Card,Delivered,3,5
+1450,08-04-2026,Arjun Singh,Guwahati,Assam,Grocery,Tea Powder,5,893,15,COD,Cancelled,1,
+1451,09-07-2026,Divya Iyer,Pune,Maharashtra,Electronics,Earbuds,1,1330,13,COD,Shipped,,3
+1452,06-06-2026,Kiran Reddy,Kochi,Not Found,Electronics,Earbuds,1,1330,20,Wallet,Delivered,4,7
+1453,26-08-2026,Anjali Nair,Thiruvananthapuram,Kerala,Electronics,Smart Watch,4,1301,4,Credit Card,Delivered,3,7
+1454,18-04-2026,Aisha Khan,Bhubaneswar,Odisha,Grocery,Sugar,3,408,5,Net Banking,Delivered,3,2
+1455,15-11-2026,Aisha Khan,Mumbai,Maharashtra,Beauty,Perfume,3,851,24,Wallet,Shipped,,2
+1456,27-10-2026,Rahul Kumar,Coimbatore,Tamil Nadu,Fashion,Jeans,5,1950,14,Debit Card,Delivered,5,7
+1457,12-07-2026,Aditya Singh,Bengaluru,Karnataka,Beauty,Perfume,3,851,2,Credit Card,Delivered,5,7
+1458,20-06-2026,Nikhil Sharma,Lucknow,Uttar Pradesh,Electronics,USB Cable,5,1867,6,Credit Card,Delivered,4,2
+1459,17-05-2026,Kiran Reddy,Guwahati,Assam,Home & Kitchen,Mixer,3,1200,6,Debit Card,Delivered,3,7
+1460,08-09-2026,Sneha Patel,Pune,Maharashtra,Beauty,Moisturizer,4,132,26,COD,Delivered,5,2
+1461,06-07-2026,Sneha Patel,Kozhikode,Kerala,Beauty,Lipstick,2,1658,19,Wallet,Shipped,,4
+1462,16-12-2026,Pooja Gupta,Ahmedabad,Gujarat,Electronics,Bluetooth Speaker,3,1282,22,UPI,Shipped,,1
+1463,31-07-2026,Anjali Nair,Lucknow,Uttar Pradesh,Home & Kitchen,Lunch Box,5,561,28,COD,Returned,2,
+1464,16-12-2026,Lakshmi Nair,Chandigarh,Chandigarh,Home & Kitchen,Water Bottle,3,270,24,Net Banking,Shipped,,4
+1465,18-08-2026,Rohit Verma,Bengaluru,Karnataka,Fashion,Saree,3,400,6,COD,Delivered,4,5
+1466,17-10-2026,Anu Joseph,Hyderabad,Telangana,Electronics,Power Bank,5,404,17,Debit Card,Delivered,4,7
+1467,23-06-2026,Sneha Patel,Pune,Maharashtra,Beauty,Perfume,2,851,18,Wallet,Cancelled,2,
+1468,14-06-2026,Priya Sharma,Patna,Bihar,Home & Kitchen,Water Bottle,3,270,17,UPI,Delivered,4,4
+1469,11-12-2026,Sanjay Kumar,Thiruvananthapuram,Kerala,Electronics,Earbuds,2,1330,20,Debit Card,Returned,1,
+1470,02-04-2026,Aisha Khan,Visakhapatnam,Andhra Pradesh,Electronics,Smart Watch,1,1301,3,Net Banking,Delivered,4,6
+1471,10-05-2026,Sanjay Kumar,Guwahati,Assam,Electronics,Bluetooth Speaker,1,1282,19,Net Banking,Delivered,3,7
+1472,07-12-2026,Akash Nair,Delhi,Delhi,Home & Kitchen,Mixer,3,1200,28,COD,Processing,,
+1473,27-05-2026,Aisha Khan,Mysuru,Karnataka,Electronics,Earbuds,5,1330,26,Debit Card,Delivered,4,3
+1474,18-12-2026,Kiran Reddy,Patna,Bihar,Beauty,Sunscreen,1,189,16,Debit Card,Delivered,4,7
+1475,25-04-2026,Arjun Singh,Ahmedabad,Gujarat,Electronics,Mobile Charger,2,1897,17,Net Banking,Shipped,,4
+1476,11-10-2026,Vivek Rao,Mumbai,Maharashtra,Fashion,Saree,3,400,25,Credit Card,Processing,,
+1477,19-07-2026,Divya Iyer,Visakhapatnam,Andhra Pradesh,Electronics,Mobile Charger,4,1897,4,Credit Card,Delivered,5,5
+1478,10-07-2026,Aisha Khan,Jaipur,Rajasthan,Home & Kitchen,Storage Box,4,965,5,UPI,Delivered,4,6
+1479,11-08-2026,Anu Joseph,Indore,Madhya Pradesh,Electronics,Power Bank,1,404,18,COD,Delivered,4,2
+1480,13-02-2026,Nikhil Sharma,Guwahati,Assam,Fashion,Shirt,5,765,6,COD,Shipped,,1
+1481,20-02-2026,Priya Sharma,Mysuru,Karnataka,Beauty,Sunscreen,2,189,2,COD,Delivered,5,7
+1482,02-02-2026,Anu Joseph,Mumbai,Maharashtra,Fashion,Shirt,1,765,11,COD,Delivered,3,7
+1483,01-06-2026,Akash Nair,Mysuru,Karnataka,Beauty,Sunscreen,1,189,8,COD,Delivered,5,5
+1484,09-10-2026,Rohit Verma,Kozhikode,Kerala,Grocery,Cooking Oil,3,1939,27,Net Banking,Returned,2,
+1485,16-05-2026,Vivek Rao,Bengaluru,Karnataka,Home & Kitchen,Pressure Cooker,3,637,24,Wallet,Processing,,
+1486,13-08-2026,Aisha Khan,Bhubaneswar,Odisha,Electronics,Power Bank,4,404,0,COD,Delivered,4,5
+1487,14-05-2026,Sanjay Kumar,Jaipur,Rajasthan,Grocery,Wheat Flour,1,500,11,UPI,Cancelled,1,
+1488,02-03-2026,Rohit Verma,Kochi,Not Found,Grocery,Tea Powder,5,893,18,Wallet,Delivered,5,7
+1489,10-05-2026,Sneha Patel,Bengaluru,Karnataka,Grocery,Rice 5kg,2,202,2,COD,Returned,3,
+1490,11-07-2026,Riya Patel,Mysuru,Karnataka,Fashion,Shirt,5,765,24,Net Banking,Delivered,5,5
+1491,03-03-2026,Rohit Verma,Patna,Bihar,Electronics,Power Bank,5,404,23,Credit Card,Returned,3,
+1492,14-06-2026,Rohit Verma,Coimbatore,Tamil Nadu,Home & Kitchen,Storage Box,4,965,2,COD,Delivered,3,3
+1493,26-10-2026,Divya Iyer,Chennai,Tamil Nadu,Beauty,Lipstick,5,1658,1,UPI,Delivered,4,2
+1494,19-08-2026,Riya Patel,Delhi,Delhi,Electronics,Power Bank,2,404,1,Net Banking,Cancelled,3,
+1495,24-12-2026,Vivek Rao,Bhubaneswar,Odisha,Beauty,Moisturizer,3,132,17,Debit Card,Shipped,,1
+1496,26-01-2026,Sneha Patel,Guwahati,Assam,Electronics,Mobile Charger,5,1897,14,Debit Card,Delivered,5,3
+1497,15-04-2026,Meera Menon,Coimbatore,Tamil Nadu,Electronics,Power Bank,1,404,28,Credit Card,Shipped,,3
+1498,22-08-2026,Sanjay Kumar,Lucknow,Uttar Pradesh,Grocery,Wheat Flour,4,500,27,COD,Processing,,
+1499,21-07-2026,Neha Das,Mumbai,Maharashtra,Grocery,Salt,3,270,22,COD,Shipped,,4
+1500,02-11-2026,Nikhil Sharma,Guwahati,Assam,Grocery,Tea Powder,3,893,21,COD,Delivered,4,3
